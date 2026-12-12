@@ -12,8 +12,8 @@ This is the official repository for the paper **"Spotlight-WAM: Interaction Grou
 Shin-Fang Chng<sup>&#9993;&#xFE0E;</sup>,
 Hanwen Yang,
 Zirui Wang,
-[Huangying Zhan](https://huangying-zhan.github.io/)<sup>&Dagger;</sup>,
-[Yi Xu](https://www.linkedin.com/in/yi-xu-42654823)<br>
+Huangying Zhan<sup>&Dagger;</sup>,
+Yi Xu<br>
 Goertek Alpha Labs
 
 <sup>&#9993;&#xFE0E;</sup> Corresponding author &nbsp;&nbsp; <sup>&Dagger;</sup> Project lead
