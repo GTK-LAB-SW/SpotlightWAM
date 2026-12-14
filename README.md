@@ -20,6 +20,6 @@ Goertek Alpha Labs
 
 ## Updates and News
 
-- `Dec 11, 2026`: Our [project page](https://gtk-lab-sw.github.io/SpotlightWAM/) is online, in English and [Chinese](https://gtk-lab-sw.github.io/SpotlightWAM/#zh).
-- Our arXiv paper will be released soon.
-- The code and pretrained models will be released when the paper is accepted.
+- 🌐 `Dec 11, 2026`: Our [project page](https://gtk-lab-sw.github.io/SpotlightWAM/) is online, in English and [Chinese](https://gtk-lab-sw.github.io/SpotlightWAM/#zh).
+- 📄 Our arXiv paper will be released soon.
+- 💻 The code and pretrained models will be released when the paper is accepted.
