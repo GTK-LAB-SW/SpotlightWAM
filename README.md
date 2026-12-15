@@ -6,7 +6,7 @@
   Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation
 </h1>
 
-[Project Page](https://gtk-lab-sw.github.io/SpotlightWAM/) | Paper (coming soon) | Code (coming soon)
+[Project Page](https://gtk-lab-sw.github.io/SpotlightWAM/) | [Paper](https://arxiv.org/abs/2612.22905) | Code (coming soon)
 
 This is the official repository for the paper **"Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation"**.<br>
 Shin-Fang Chng<sup>&#9993;&#xFE0E;</sup>,
@@ -21,5 +21,5 @@ Goertek Alpha Labs
 ## Updates and News
 
 - 🌐 `Dec 11, 2026`: Our [project page](https://gtk-lab-sw.github.io/SpotlightWAM/) is online, in English and [Chinese](https://gtk-lab-sw.github.io/SpotlightWAM/#zh).
-- 📄 Our arXiv paper will be released soon.
+- 📄 `Dec 14, 2026`: Our [arXiv paper](https://arxiv.org/abs/2612.22905) is released.
 - 💻 The code and pretrained models will be released when the paper is accepted.
